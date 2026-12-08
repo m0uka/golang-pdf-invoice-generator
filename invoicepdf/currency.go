@@ -12,3 +12,11 @@ var currencySymbols = map[string]string{
 	"SGD": "SGD$",
 	"CZK": "CZK Kč",
 }
+
+func currencySymbol(currency string) string {
+	if symbol, ok := currencySymbols[currency]; ok {
+		return symbol
+	}
+
+	return currency + " "
+}
